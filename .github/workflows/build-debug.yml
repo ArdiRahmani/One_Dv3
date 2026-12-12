@@ -61,7 +61,7 @@ jobs:
         run: chmod +x gradlew
 
       - name: assembleDebug
-        working-directory: projects/NSBOS/proj.android-studio
+        working-directory: projects/NarutoSenki/proj.android-studio
         run: ./gradlew assembleDebug --stacktrace --info
 
       - name: Locate APK
@@ -81,5 +81,5 @@ jobs:
         with:
           name: build-logs
           path: |
-            projects/NSBOS/**
-            projects/NSBOS/**/build.log
+            projects/NSV3/**
+            projects/NSV3/**/build.log
